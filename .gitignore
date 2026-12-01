@@ -1,0 +1,49 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.secrets/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Roblox places, models, recoveries, and generated outputs
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.autosave
+*.bak
+*.backup
+*.log
+*.zip
+build/
+dist/
+backups/
+private-assets/
+*.sourcemap.json
+sourcemap.json
+
+# Dependency and tool caches
+Packages/
+ServerPackages/
+node_modules/
+.rokit/
+.wally/
+
+# Local editor and OS data
+.vscode/
+.idea/
+.obsidian/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
